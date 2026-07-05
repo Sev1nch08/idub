@@ -1,0 +1,76 @@
+#root{
+  margin: 0 auto;
+  padding: 2rem;
+}
+header{
+  background-color: rgb(155, 61, 242);
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  align-items: center;
+}
+h1{
+  text-align: center;
+  font-size: 55px; 
+}
+h1:hover{
+  color: rgb(82, 5, 123);
+
+}
+.icons{
+  margin-bottom: 8px;
+  margin-left: 5px;
+}
+
+a{
+  color: white;
+
+}
+.savat{
+  height: 100vh;
+  border-radius: 15px;
+  position: absolute;
+  right: 2%;
+  top: 2%;
+  display: flex;
+  width: 300px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px 10px 60px;
+
+}
+table{
+  font-size: 55px;
+}
+select{
+  width: 850px;
+  height: 70px;
+  margin-top: 35px;
+  font-size: 45px;
+
+}
+ul{
+  background-color: aliceblue; 
+}
+li{
+  list-style: none;
+  background-color: bisque;
+  margin-top: 20px;
+  font-size: 90px;
+  font-weight: 800;
+}
+.payment{
+    margin-top: 25px;
+    text-align: right;
+      font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+.formm{
+  display: flex;
+
+}                      
